@@ -1,0 +1,3 @@
+[deps]
+Monad = "9a90e39e-be29-40cd-bd0d-9689829c54e4"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
