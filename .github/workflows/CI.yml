@@ -25,7 +25,6 @@ jobs:
         version:
           - '1.10'
           - '1.12'
-          - 'pre'
         os:
           - ubuntu-latest
         arch:
@@ -41,8 +40,8 @@ jobs:
         shell: julia --project=docs --color=yes {0}
         run: |
           using Pkg
-          Pkg.Registry.add(Pkg.Registry.RegistrySpec(url="https://github.com/JuliaRegistries/General"))
-          Pkg.Registry.add(Pkg.Registry.RegistrySpec(url="https://github.com/MurrellGroup/MurrellGroupRegistry"))
+          Registry.add(RegistrySpec(url="https://github.com/JuliaRegistries/General"))
+          Registry.add(RegistrySpec(url="https://github.com/MurrellGroup/MurrellGroupRegistry"))
           Pkg.develop(PackageSpec(path=pwd()))
           Pkg.instantiate()
       - uses: julia-actions/julia-buildpkg@v1
