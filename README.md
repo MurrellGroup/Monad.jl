@@ -4,6 +4,10 @@
 [![Coverage](https://codecov.io/gh/MurrellGroup/Monad.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/MurrellGroup/Monad.jl)
 
 ```julia
+using Pkg
+Registry.add("https://github.com/MurrellGroup/MurrellGroupRegistry")
+Pkg.add("https://github.com/MurrellGroup/Monad.jl")
+
 using Monad
 model,tknz = Monad.load_monad()
 Monad.generate(model, tknz, "Can we just code LLMs in Julia instead?")
