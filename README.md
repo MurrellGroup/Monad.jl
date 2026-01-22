@@ -9,6 +9,6 @@ Registry.add(url="https://github.com/MurrellGroup/MurrellGroupRegistry")
 Pkg.add(url="https://github.com/MurrellGroup/Monad.jl")
 
 using Monad
-model,tknz = Monad.load_monad()
+model, tknz = Monad.load_monad();
 Monad.generate(model, tknz, "Can we just code LLMs in Julia instead?")
 ```
