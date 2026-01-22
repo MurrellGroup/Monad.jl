@@ -5,8 +5,8 @@
 
 ```julia
 using Pkg
-Registry.add("https://github.com/MurrellGroup/MurrellGroupRegistry")
-Pkg.add("https://github.com/MurrellGroup/Monad.jl")
+Registry.add(url="https://github.com/MurrellGroup/MurrellGroupRegistry")
+Pkg.add(url="https://github.com/MurrellGroup/Monad.jl")
 
 using Monad
 model,tknz = Monad.load_monad()
