@@ -6,6 +6,7 @@
 ```julia
 using Pkg
 Registry.add(url="https://github.com/MurrellGroup/MurrellGroupRegistry")
+Pkg.activate(temp=true)
 Pkg.add(url="https://github.com/MurrellGroup/Monad.jl")
 
 using Monad
